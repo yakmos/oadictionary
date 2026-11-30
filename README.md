@@ -1,3 +1,22 @@
+# OADictionary
+
+A website for learning English vocabulary through word associations, built for Israeli psychometric exam students.
+
+This version rebuilds the original PHP/MySQL site on a serverless stack. The 3,650 words and associations were recovered from the original MySQL table file (`words.ibd`).
+
+## Features
+
+- Practice mode: a random word, reveal the association and rate it
+- Browse and search the full dictionary
+- Users can add words, edit their own words, and see top contributors
+- Psychometric and Word of the Week pages, with SEO
+- Dark mode and a high-contrast accessibility mode
+- Admin panel
+
+**Stack:** HTML, CSS, JavaScript (no build step) · Firebase Firestore · GitHub Pages
+
+---
+
 # OADictionary (גרסה חדשה)
 
 אתר מודרני ללימוד אנגלית באמצעות אסוציאציות, בהשראת האתר המקורי [OADictionary.com](https://oadictionary.com/). נבנה מחדש עם:
